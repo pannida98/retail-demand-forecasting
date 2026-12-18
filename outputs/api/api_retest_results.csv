@@ -1,0 +1,4 @@
+Test_Case,Predicted_Sales_Qty,HTTP_Status,API_Status
+1,140.78,200,success
+2,111.79,200,success
+3,30.1,200,success
