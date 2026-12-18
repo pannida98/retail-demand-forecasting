@@ -1,0 +1,4 @@
+Test_Case,Week_Start,SKU,Category,Is_Peak,Actual_Sales,Predicted_Sales,Absolute_Error
+1,2025-11-24,NIVEA_001,FMCG,1,123,78.33,44.67
+2,2025-12-08,NIVEA_005,FMCG,0,106,147.27,41.27
+3,2025-11-17,SIGNIFY_004,Appliances,0,28,31.58,3.58

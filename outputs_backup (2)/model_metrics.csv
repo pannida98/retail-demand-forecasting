@@ -1,0 +1,4 @@
+Model_Version,MAE,RMSE,WAPE_percent,Train_Rows,Test_Rows,Features
+V3_lag_rolling_calendar_promo,6.191946983337402,10.676232538828692,12.057015308824157,525,135,"SKU_Code, Category_Code, Lag_1, Lag_2, Lag_4, Rolling_Mean_4, Rolling_Mean_8, Week_Of_Year, Month, Is_Promotion, Is_Double_Day, Is_Peak"
+V2_lag_rolling,10.977375984191895,21.961163313718078,21.375245179996575,525,135,"SKU_Code, Category_Code, Lag_1, Lag_2, Lag_4, Rolling_Mean_4, Rolling_Mean_8"
+V1_lag_only,11.226130485534668,21.888307196842778,21.859622919832873,525,135,"SKU_Code, Category_Code, Lag_1, Lag_2, Lag_4"
