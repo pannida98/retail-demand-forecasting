@@ -1,0 +1,406 @@
+Week_Start,SKU,Category,Sales_Qty,Is_Peak,Model_Version,Predicted_Sales_Qty
+2025-11-03,NIVEA_001,FMCG,55,0,V1_lag_only,66.247154
+2025-11-10,NIVEA_001,FMCG,64,0,V1_lag_only,73.72887
+2025-11-17,NIVEA_001,FMCG,63,0,V1_lag_only,72.276054
+2025-11-24,NIVEA_001,FMCG,123,1,V1_lag_only,70.6205
+2025-12-01,NIVEA_001,FMCG,72,0,V1_lag_only,118.71523
+2025-12-08,NIVEA_001,FMCG,48,0,V1_lag_only,72.82871
+2025-12-15,NIVEA_001,FMCG,75,0,V1_lag_only,65.406364
+2025-12-22,NIVEA_001,FMCG,63,0,V1_lag_only,95.31292
+2025-12-29,NIVEA_001,FMCG,85,0,V1_lag_only,68.98146
+2025-11-03,NIVEA_002,FMCG,83,0,V1_lag_only,118.25796
+2025-11-10,NIVEA_002,FMCG,116,0,V1_lag_only,102.36441
+2025-11-17,NIVEA_002,FMCG,87,0,V1_lag_only,107.60745
+2025-11-24,NIVEA_002,FMCG,173,1,V1_lag_only,87.79099
+2025-12-01,NIVEA_002,FMCG,75,0,V1_lag_only,123.290375
+2025-12-08,NIVEA_002,FMCG,100,0,V1_lag_only,112.06277
+2025-12-15,NIVEA_002,FMCG,98,0,V1_lag_only,96.88829
+2025-12-22,NIVEA_002,FMCG,82,0,V1_lag_only,91.53302
+2025-12-29,NIVEA_002,FMCG,98,0,V1_lag_only,109.9183
+2025-11-03,NIVEA_003,FMCG,112,0,V1_lag_only,118.53697
+2025-11-10,NIVEA_003,FMCG,85,0,V1_lag_only,101.72048
+2025-11-17,NIVEA_003,FMCG,86,0,V1_lag_only,107.810814
+2025-11-24,NIVEA_003,FMCG,172,1,V1_lag_only,106.711784
+2025-12-01,NIVEA_003,FMCG,98,0,V1_lag_only,127.40318
+2025-12-08,NIVEA_003,FMCG,111,0,V1_lag_only,101.49044
+2025-12-15,NIVEA_003,FMCG,103,0,V1_lag_only,98.49621
+2025-12-22,NIVEA_003,FMCG,114,0,V1_lag_only,105.68299
+2025-12-29,NIVEA_003,FMCG,92,0,V1_lag_only,108.98259
+2025-11-03,NIVEA_004,FMCG,146,0,V1_lag_only,142.13852
+2025-11-10,NIVEA_004,FMCG,154,0,V1_lag_only,143.08711
+2025-11-17,NIVEA_004,FMCG,147,0,V1_lag_only,140.52824
+2025-11-24,NIVEA_004,FMCG,237,1,V1_lag_only,160.2396
+2025-12-01,NIVEA_004,FMCG,144,0,V1_lag_only,136.88614
+2025-12-08,NIVEA_004,FMCG,140,0,V1_lag_only,136.39914
+2025-12-15,NIVEA_004,FMCG,118,0,V1_lag_only,162.94078
+2025-12-22,NIVEA_004,FMCG,134,0,V1_lag_only,114.2779
+2025-12-29,NIVEA_004,FMCG,126,0,V1_lag_only,147.68393
+2025-11-03,NIVEA_005,FMCG,126,0,V1_lag_only,162.81818
+2025-11-10,NIVEA_005,FMCG,148,0,V1_lag_only,172.09232
+2025-11-17,NIVEA_005,FMCG,128,0,V1_lag_only,148.35811
+2025-11-24,NIVEA_005,FMCG,232,1,V1_lag_only,151.16156
+2025-12-01,NIVEA_005,FMCG,142,0,V1_lag_only,134.15001
+2025-12-08,NIVEA_005,FMCG,106,0,V1_lag_only,160.45656
+2025-12-15,NIVEA_005,FMCG,122,0,V1_lag_only,120.05159
+2025-12-22,NIVEA_005,FMCG,169,0,V1_lag_only,144.06374
+2025-12-29,NIVEA_005,FMCG,104,0,V1_lag_only,225.12961
+2025-11-03,SIGNIFY_001,Appliances,16,0,V1_lag_only,22.063646
+2025-11-10,SIGNIFY_001,Appliances,21,0,V1_lag_only,20.38704
+2025-11-17,SIGNIFY_001,Appliances,19,0,V1_lag_only,19.737974
+2025-11-24,SIGNIFY_001,Appliances,35,1,V1_lag_only,20.993122
+2025-12-01,SIGNIFY_001,Appliances,21,0,V1_lag_only,22.780144
+2025-12-08,SIGNIFY_001,Appliances,24,0,V1_lag_only,23.307026
+2025-12-15,SIGNIFY_001,Appliances,21,0,V1_lag_only,24.953327
+2025-12-22,SIGNIFY_001,Appliances,15,0,V1_lag_only,24.089552
+2025-12-29,SIGNIFY_001,Appliances,19,0,V1_lag_only,20.461065
+2025-11-03,SIGNIFY_002,Appliances,27,0,V1_lag_only,27.263447
+2025-11-10,SIGNIFY_002,Appliances,35,0,V1_lag_only,28.98104
+2025-11-17,SIGNIFY_002,Appliances,23,0,V1_lag_only,30.488932
+2025-11-24,SIGNIFY_002,Appliances,30,1,V1_lag_only,29.053305
+2025-12-01,SIGNIFY_002,Appliances,31,0,V1_lag_only,28.010096
+2025-12-08,SIGNIFY_002,Appliances,21,0,V1_lag_only,30.518902
+2025-12-15,SIGNIFY_002,Appliances,24,0,V1_lag_only,23.804945
+2025-12-22,SIGNIFY_002,Appliances,29,0,V1_lag_only,30.35318
+2025-12-29,SIGNIFY_002,Appliances,15,0,V1_lag_only,28.85676
+2025-11-03,SIGNIFY_003,Appliances,30,0,V1_lag_only,29.957203
+2025-11-10,SIGNIFY_003,Appliances,26,0,V1_lag_only,29.412327
+2025-11-17,SIGNIFY_003,Appliances,30,0,V1_lag_only,28.229431
+2025-11-24,SIGNIFY_003,Appliances,47,1,V1_lag_only,29.89543
+2025-12-01,SIGNIFY_003,Appliances,23,0,V1_lag_only,29.648872
+2025-12-08,SIGNIFY_003,Appliances,31,0,V1_lag_only,26.294588
+2025-12-15,SIGNIFY_003,Appliances,26,0,V1_lag_only,28.617605
+2025-12-22,SIGNIFY_003,Appliances,26,0,V1_lag_only,28.860826
+2025-12-29,SIGNIFY_003,Appliances,24,0,V1_lag_only,28.49546
+2025-11-03,SIGNIFY_004,Appliances,32,0,V1_lag_only,34.9497
+2025-11-10,SIGNIFY_004,Appliances,31,0,V1_lag_only,33.46424
+2025-11-17,SIGNIFY_004,Appliances,28,0,V1_lag_only,33.894367
+2025-11-24,SIGNIFY_004,Appliances,52,1,V1_lag_only,32.021954
+2025-12-01,SIGNIFY_004,Appliances,27,0,V1_lag_only,36.003075
+2025-12-08,SIGNIFY_004,Appliances,33,0,V1_lag_only,32.31969
+2025-12-15,SIGNIFY_004,Appliances,34,0,V1_lag_only,34.639496
+2025-12-22,SIGNIFY_004,Appliances,31,0,V1_lag_only,34.214954
+2025-12-29,SIGNIFY_004,Appliances,28,0,V1_lag_only,33.903038
+2025-11-03,SIGNIFY_005,Appliances,31,0,V1_lag_only,30.812906
+2025-11-10,SIGNIFY_005,Appliances,28,0,V1_lag_only,32.811546
+2025-11-17,SIGNIFY_005,Appliances,32,0,V1_lag_only,31.142284
+2025-11-24,SIGNIFY_005,Appliances,59,1,V1_lag_only,30.48868
+2025-12-01,SIGNIFY_005,Appliances,34,0,V1_lag_only,35.28267
+2025-12-08,SIGNIFY_005,Appliances,34,0,V1_lag_only,32.592197
+2025-12-15,SIGNIFY_005,Appliances,35,0,V1_lag_only,35.052788
+2025-12-22,SIGNIFY_005,Appliances,36,0,V1_lag_only,33.6417
+2025-12-29,SIGNIFY_005,Appliances,31,0,V1_lag_only,34.31028
+2025-11-03,YSL_001,High Value,7,0,V1_lag_only,8.952069
+2025-11-10,YSL_001,High Value,6,0,V1_lag_only,7.8024497
+2025-11-17,YSL_001,High Value,7,0,V1_lag_only,7.8024497
+2025-11-24,YSL_001,High Value,10,1,V1_lag_only,7.8024497
+2025-12-01,YSL_001,High Value,6,0,V1_lag_only,7.870043
+2025-12-08,YSL_001,High Value,7,0,V1_lag_only,8.880481
+2025-12-15,YSL_001,High Value,4,0,V1_lag_only,7.8024497
+2025-12-22,YSL_001,High Value,6,0,V1_lag_only,8.247392
+2025-12-29,YSL_001,High Value,5,0,V1_lag_only,7.8024497
+2025-11-03,YSL_002,High Value,9,0,V1_lag_only,8.773435
+2025-11-10,YSL_002,High Value,7,0,V1_lag_only,7.8409934
+2025-11-17,YSL_002,High Value,8,0,V1_lag_only,8.773435
+2025-11-24,YSL_002,High Value,11,1,V1_lag_only,7.8024497
+2025-12-01,YSL_002,High Value,7,0,V1_lag_only,9.989602
+2025-12-08,YSL_002,High Value,7,0,V1_lag_only,8.880481
+2025-12-15,YSL_002,High Value,7,0,V1_lag_only,7.8024497
+2025-12-22,YSL_002,High Value,9,0,V1_lag_only,8.2987795
+2025-12-29,YSL_002,High Value,6,0,V1_lag_only,7.8409934
+2025-11-03,YSL_003,High Value,10,0,V1_lag_only,10.4480505
+2025-11-10,YSL_003,High Value,11,0,V1_lag_only,9.623075
+2025-11-17,YSL_003,High Value,9,0,V1_lag_only,11.183324
+2025-11-24,YSL_003,High Value,15,1,V1_lag_only,10.119887
+2025-12-01,YSL_003,High Value,9,0,V1_lag_only,11.767999
+2025-12-08,YSL_003,High Value,9,0,V1_lag_only,10.067073
+2025-12-15,YSL_003,High Value,13,0,V1_lag_only,9.484656
+2025-12-22,YSL_003,High Value,10,0,V1_lag_only,11.046109
+2025-12-29,YSL_003,High Value,12,0,V1_lag_only,9.623075
+2025-11-03,YSL_004,High Value,11,0,V1_lag_only,12.903465
+2025-11-10,YSL_004,High Value,13,0,V1_lag_only,11.932356
+2025-11-17,YSL_004,High Value,12,0,V1_lag_only,11.98517
+2025-11-24,YSL_004,High Value,21,1,V1_lag_only,11.98517
+2025-12-01,YSL_004,High Value,14,0,V1_lag_only,16.648333
+2025-12-08,YSL_004,High Value,14,0,V1_lag_only,20.892668
+2025-12-15,YSL_004,High Value,15,0,V1_lag_only,12.903465
+2025-12-22,YSL_004,High Value,13,0,V1_lag_only,13.246276
+2025-12-29,YSL_004,High Value,12,0,V1_lag_only,11.932356
+2025-11-03,YSL_005,High Value,13,0,V1_lag_only,13.47876
+2025-11-10,YSL_005,High Value,13,0,V1_lag_only,12.50765
+2025-11-17,YSL_005,High Value,12,0,V1_lag_only,12.560465
+2025-11-24,YSL_005,High Value,20,1,V1_lag_only,12.560465
+2025-12-01,YSL_005,High Value,11,0,V1_lag_only,17.077902
+2025-12-08,YSL_005,High Value,12,0,V1_lag_only,19.418156
+2025-12-15,YSL_005,High Value,12,0,V1_lag_only,12.560465
+2025-12-22,YSL_005,High Value,14,0,V1_lag_only,12.747136
+2025-12-29,YSL_005,High Value,13,0,V1_lag_only,13.531572
+2025-11-03,NIVEA_001,FMCG,55,0,V2_lag_rolling,65.42366
+2025-11-10,NIVEA_001,FMCG,64,0,V2_lag_rolling,72.01021
+2025-11-17,NIVEA_001,FMCG,63,0,V2_lag_rolling,69.89634
+2025-11-24,NIVEA_001,FMCG,123,1,V2_lag_rolling,65.48289
+2025-12-01,NIVEA_001,FMCG,72,0,V2_lag_rolling,109.39165
+2025-12-08,NIVEA_001,FMCG,48,0,V2_lag_rolling,74.352066
+2025-12-15,NIVEA_001,FMCG,75,0,V2_lag_rolling,66.24466
+2025-12-22,NIVEA_001,FMCG,63,0,V2_lag_rolling,96.7808
+2025-12-29,NIVEA_001,FMCG,85,0,V2_lag_rolling,66.01983
+2025-11-03,NIVEA_002,FMCG,83,0,V2_lag_rolling,102.045876
+2025-11-10,NIVEA_002,FMCG,116,0,V2_lag_rolling,90.34259
+2025-11-17,NIVEA_002,FMCG,87,0,V2_lag_rolling,93.86558
+2025-11-24,NIVEA_002,FMCG,173,1,V2_lag_rolling,84.15315
+2025-12-01,NIVEA_002,FMCG,75,0,V2_lag_rolling,100.84285
+2025-12-08,NIVEA_002,FMCG,100,0,V2_lag_rolling,104.70834
+2025-12-15,NIVEA_002,FMCG,98,0,V2_lag_rolling,99.83456
+2025-12-22,NIVEA_002,FMCG,82,0,V2_lag_rolling,99.636444
+2025-12-29,NIVEA_002,FMCG,98,0,V2_lag_rolling,99.979774
+2025-11-03,NIVEA_003,FMCG,112,0,V2_lag_rolling,105.9447
+2025-11-10,NIVEA_003,FMCG,85,0,V2_lag_rolling,95.45427
+2025-11-17,NIVEA_003,FMCG,86,0,V2_lag_rolling,100.002495
+2025-11-24,NIVEA_003,FMCG,172,1,V2_lag_rolling,103.224625
+2025-12-01,NIVEA_003,FMCG,98,0,V2_lag_rolling,114.1032
+2025-12-08,NIVEA_003,FMCG,111,0,V2_lag_rolling,98.37453
+2025-12-15,NIVEA_003,FMCG,103,0,V2_lag_rolling,106.26892
+2025-12-22,NIVEA_003,FMCG,114,0,V2_lag_rolling,110.57608
+2025-12-29,NIVEA_003,FMCG,92,0,V2_lag_rolling,109.999535
+2025-11-03,NIVEA_004,FMCG,146,0,V2_lag_rolling,148.22748
+2025-11-10,NIVEA_004,FMCG,154,0,V2_lag_rolling,145.47247
+2025-11-17,NIVEA_004,FMCG,147,0,V2_lag_rolling,147.62703
+2025-11-24,NIVEA_004,FMCG,237,1,V2_lag_rolling,153.03523
+2025-12-01,NIVEA_004,FMCG,144,0,V2_lag_rolling,139.11507
+2025-12-08,NIVEA_004,FMCG,140,0,V2_lag_rolling,149.0228
+2025-12-15,NIVEA_004,FMCG,118,0,V2_lag_rolling,167.22383
+2025-12-22,NIVEA_004,FMCG,134,0,V2_lag_rolling,135.29121
+2025-12-29,NIVEA_004,FMCG,126,0,V2_lag_rolling,169.22343
+2025-11-03,NIVEA_005,FMCG,126,0,V2_lag_rolling,153.01491
+2025-11-10,NIVEA_005,FMCG,148,0,V2_lag_rolling,181.85477
+2025-11-17,NIVEA_005,FMCG,128,0,V2_lag_rolling,157.20064
+2025-11-24,NIVEA_005,FMCG,232,1,V2_lag_rolling,136.72743
+2025-12-01,NIVEA_005,FMCG,142,0,V2_lag_rolling,148.22554
+2025-12-08,NIVEA_005,FMCG,106,0,V2_lag_rolling,162.68785
+2025-12-15,NIVEA_005,FMCG,122,0,V2_lag_rolling,119.16013
+2025-12-22,NIVEA_005,FMCG,169,0,V2_lag_rolling,149.1053
+2025-12-29,NIVEA_005,FMCG,104,0,V2_lag_rolling,213.04242
+2025-11-03,SIGNIFY_001,Appliances,16,0,V2_lag_rolling,19.995268
+2025-11-10,SIGNIFY_001,Appliances,21,0,V2_lag_rolling,18.538252
+2025-11-17,SIGNIFY_001,Appliances,19,0,V2_lag_rolling,18.601236
+2025-11-24,SIGNIFY_001,Appliances,35,1,V2_lag_rolling,18.35506
+2025-12-01,SIGNIFY_001,Appliances,21,0,V2_lag_rolling,23.447844
+2025-12-08,SIGNIFY_001,Appliances,24,0,V2_lag_rolling,23.201715
+2025-12-15,SIGNIFY_001,Appliances,21,0,V2_lag_rolling,24.788576
+2025-12-22,SIGNIFY_001,Appliances,15,0,V2_lag_rolling,22.13879
+2025-12-29,SIGNIFY_001,Appliances,19,0,V2_lag_rolling,21.899878
+2025-11-03,SIGNIFY_002,Appliances,27,0,V2_lag_rolling,26.750212
+2025-11-10,SIGNIFY_002,Appliances,35,0,V2_lag_rolling,29.329096
+2025-11-17,SIGNIFY_002,Appliances,23,0,V2_lag_rolling,29.37881
+2025-11-24,SIGNIFY_002,Appliances,30,1,V2_lag_rolling,32.530945
+2025-12-01,SIGNIFY_002,Appliances,31,0,V2_lag_rolling,31.43767
+2025-12-08,SIGNIFY_002,Appliances,21,0,V2_lag_rolling,29.771557
+2025-12-15,SIGNIFY_002,Appliances,24,0,V2_lag_rolling,28.839966
+2025-12-22,SIGNIFY_002,Appliances,29,0,V2_lag_rolling,39.873016
+2025-12-29,SIGNIFY_002,Appliances,15,0,V2_lag_rolling,30.790144
+2025-11-03,SIGNIFY_003,Appliances,30,0,V2_lag_rolling,29.329096
+2025-11-10,SIGNIFY_003,Appliances,26,0,V2_lag_rolling,29.263638
+2025-11-17,SIGNIFY_003,Appliances,30,0,V2_lag_rolling,29.287687
+2025-11-24,SIGNIFY_003,Appliances,47,1,V2_lag_rolling,30.165792
+2025-12-01,SIGNIFY_003,Appliances,23,0,V2_lag_rolling,30.799614
+2025-12-08,SIGNIFY_003,Appliances,31,0,V2_lag_rolling,27.354332
+2025-12-15,SIGNIFY_003,Appliances,26,0,V2_lag_rolling,30.343681
+2025-12-22,SIGNIFY_003,Appliances,26,0,V2_lag_rolling,29.150503
+2025-12-29,SIGNIFY_003,Appliances,24,0,V2_lag_rolling,32.684624
+2025-11-03,SIGNIFY_004,Appliances,32,0,V2_lag_rolling,38.042946
+2025-11-10,SIGNIFY_004,Appliances,31,0,V2_lag_rolling,37.36554
+2025-11-17,SIGNIFY_004,Appliances,28,0,V2_lag_rolling,39.84009
+2025-11-24,SIGNIFY_004,Appliances,52,1,V2_lag_rolling,35.268177
+2025-12-01,SIGNIFY_004,Appliances,27,0,V2_lag_rolling,37.95006
+2025-12-08,SIGNIFY_004,Appliances,33,0,V2_lag_rolling,34.462414
+2025-12-15,SIGNIFY_004,Appliances,34,0,V2_lag_rolling,33.011837
+2025-12-22,SIGNIFY_004,Appliances,31,0,V2_lag_rolling,32.201366
+2025-12-29,SIGNIFY_004,Appliances,28,0,V2_lag_rolling,35.05143
+2025-11-03,SIGNIFY_005,Appliances,31,0,V2_lag_rolling,31.18314
+2025-11-10,SIGNIFY_005,Appliances,28,0,V2_lag_rolling,32.50803
+2025-11-17,SIGNIFY_005,Appliances,32,0,V2_lag_rolling,32.53123
+2025-11-24,SIGNIFY_005,Appliances,59,1,V2_lag_rolling,31.960308
+2025-12-01,SIGNIFY_005,Appliances,34,0,V2_lag_rolling,36.94022
+2025-12-08,SIGNIFY_005,Appliances,34,0,V2_lag_rolling,32.87562
+2025-12-15,SIGNIFY_005,Appliances,35,0,V2_lag_rolling,37.299595
+2025-12-22,SIGNIFY_005,Appliances,36,0,V2_lag_rolling,31.889278
+2025-12-29,SIGNIFY_005,Appliances,31,0,V2_lag_rolling,39.87347
+2025-11-03,YSL_001,High Value,7,0,V2_lag_rolling,8.653092
+2025-11-10,YSL_001,High Value,6,0,V2_lag_rolling,8.193945
+2025-11-17,YSL_001,High Value,7,0,V2_lag_rolling,8.15832
+2025-11-24,YSL_001,High Value,10,1,V2_lag_rolling,8.193945
+2025-12-01,YSL_001,High Value,6,0,V2_lag_rolling,8.001673
+2025-12-08,YSL_001,High Value,7,0,V2_lag_rolling,8.583386
+2025-12-15,YSL_001,High Value,4,0,V2_lag_rolling,8.001673
+2025-12-22,YSL_001,High Value,6,0,V2_lag_rolling,8.191565
+2025-12-29,YSL_001,High Value,5,0,V2_lag_rolling,8.193945
+2025-11-03,YSL_002,High Value,9,0,V2_lag_rolling,8.653092
+2025-11-10,YSL_002,High Value,7,0,V2_lag_rolling,8.121068
+2025-11-17,YSL_002,High Value,8,0,V2_lag_rolling,8.546134
+2025-11-24,YSL_002,High Value,11,1,V2_lag_rolling,8.001673
+2025-12-01,YSL_002,High Value,7,0,V2_lag_rolling,8.761871
+2025-12-08,YSL_002,High Value,7,0,V2_lag_rolling,8.761172
+2025-12-15,YSL_002,High Value,7,0,V2_lag_rolling,8.001673
+2025-12-22,YSL_002,High Value,9,0,V2_lag_rolling,8.034916
+2025-12-29,YSL_002,High Value,6,0,V2_lag_rolling,8.293839
+2025-11-03,YSL_003,High Value,10,0,V2_lag_rolling,9.452469
+2025-11-10,YSL_003,High Value,11,0,V2_lag_rolling,9.246887
+2025-11-17,YSL_003,High Value,9,0,V2_lag_rolling,9.603091
+2025-11-24,YSL_003,High Value,15,1,V2_lag_rolling,9.32132
+2025-12-01,YSL_003,High Value,9,0,V2_lag_rolling,11.734626
+2025-12-08,YSL_003,High Value,9,0,V2_lag_rolling,11.238134
+2025-12-15,YSL_003,High Value,13,0,V2_lag_rolling,11.266914
+2025-12-22,YSL_003,High Value,10,0,V2_lag_rolling,11.483445
+2025-12-29,YSL_003,High Value,12,0,V2_lag_rolling,11.201821
+2025-11-03,YSL_004,High Value,11,0,V2_lag_rolling,12.107029
+2025-11-10,YSL_004,High Value,13,0,V2_lag_rolling,11.882913
+2025-11-17,YSL_004,High Value,12,0,V2_lag_rolling,11.846455
+2025-11-24,YSL_004,High Value,21,1,V2_lag_rolling,11.882913
+2025-12-01,YSL_004,High Value,14,0,V2_lag_rolling,14.315996
+2025-12-08,YSL_004,High Value,14,0,V2_lag_rolling,14.69696
+2025-12-15,YSL_004,High Value,15,0,V2_lag_rolling,14.379901
+2025-12-22,YSL_004,High Value,13,0,V2_lag_rolling,14.217657
+2025-12-29,YSL_004,High Value,12,0,V2_lag_rolling,14.155785
+2025-11-03,YSL_005,High Value,13,0,V2_lag_rolling,14.039374
+2025-11-10,YSL_005,High Value,13,0,V2_lag_rolling,13.815257
+2025-11-17,YSL_005,High Value,12,0,V2_lag_rolling,13.735854
+2025-11-24,YSL_005,High Value,20,1,V2_lag_rolling,13.815257
+2025-12-01,YSL_005,High Value,11,0,V2_lag_rolling,14.744558
+2025-12-08,YSL_005,High Value,12,0,V2_lag_rolling,14.516859
+2025-12-15,YSL_005,High Value,12,0,V2_lag_rolling,14.228582
+2025-12-22,YSL_005,High Value,14,0,V2_lag_rolling,13.735854
+2025-12-29,YSL_005,High Value,13,0,V2_lag_rolling,14.039374
+2025-11-03,NIVEA_001,FMCG,55,0,V3_lag_rolling_calendar_promo,61.462708
+2025-11-10,NIVEA_001,FMCG,64,0,V3_lag_rolling_calendar_promo,68.54059
+2025-11-17,NIVEA_001,FMCG,63,0,V3_lag_rolling_calendar_promo,67.03704
+2025-11-24,NIVEA_001,FMCG,123,1,V3_lag_rolling_calendar_promo,78.33051
+2025-12-01,NIVEA_001,FMCG,72,0,V3_lag_rolling_calendar_promo,70.6495
+2025-12-08,NIVEA_001,FMCG,48,0,V3_lag_rolling_calendar_promo,65.68049
+2025-12-15,NIVEA_001,FMCG,75,0,V3_lag_rolling_calendar_promo,59.23833
+2025-12-22,NIVEA_001,FMCG,63,0,V3_lag_rolling_calendar_promo,79.554306
+2025-12-29,NIVEA_001,FMCG,85,0,V3_lag_rolling_calendar_promo,66.9099
+2025-11-03,NIVEA_002,FMCG,83,0,V3_lag_rolling_calendar_promo,79.00512
+2025-11-10,NIVEA_002,FMCG,116,0,V3_lag_rolling_calendar_promo,81.31967
+2025-11-17,NIVEA_002,FMCG,87,0,V3_lag_rolling_calendar_promo,76.17858
+2025-11-24,NIVEA_002,FMCG,173,1,V3_lag_rolling_calendar_promo,135.16924
+2025-12-01,NIVEA_002,FMCG,75,0,V3_lag_rolling_calendar_promo,86.15379
+2025-12-08,NIVEA_002,FMCG,100,0,V3_lag_rolling_calendar_promo,106.947876
+2025-12-15,NIVEA_002,FMCG,98,0,V3_lag_rolling_calendar_promo,91.71654
+2025-12-22,NIVEA_002,FMCG,82,0,V3_lag_rolling_calendar_promo,97.503815
+2025-12-29,NIVEA_002,FMCG,98,0,V3_lag_rolling_calendar_promo,95.475044
+2025-11-03,NIVEA_003,FMCG,112,0,V3_lag_rolling_calendar_promo,87.24017
+2025-11-10,NIVEA_003,FMCG,85,0,V3_lag_rolling_calendar_promo,89.68317
+2025-11-17,NIVEA_003,FMCG,86,0,V3_lag_rolling_calendar_promo,92.90735
+2025-11-24,NIVEA_003,FMCG,172,1,V3_lag_rolling_calendar_promo,144.93073
+2025-12-01,NIVEA_003,FMCG,98,0,V3_lag_rolling_calendar_promo,86.956276
+2025-12-08,NIVEA_003,FMCG,111,0,V3_lag_rolling_calendar_promo,96.53502
+2025-12-15,NIVEA_003,FMCG,103,0,V3_lag_rolling_calendar_promo,90.94989
+2025-12-22,NIVEA_003,FMCG,114,0,V3_lag_rolling_calendar_promo,103.24365
+2025-12-29,NIVEA_003,FMCG,92,0,V3_lag_rolling_calendar_promo,91.97688
+2025-11-03,NIVEA_004,FMCG,146,0,V3_lag_rolling_calendar_promo,128.72957
+2025-11-10,NIVEA_004,FMCG,154,0,V3_lag_rolling_calendar_promo,132.52977
+2025-11-17,NIVEA_004,FMCG,147,0,V3_lag_rolling_calendar_promo,145.12366
+2025-11-24,NIVEA_004,FMCG,237,1,V3_lag_rolling_calendar_promo,239.22931
+2025-12-01,NIVEA_004,FMCG,144,0,V3_lag_rolling_calendar_promo,146.52449
+2025-12-08,NIVEA_004,FMCG,140,0,V3_lag_rolling_calendar_promo,145.02492
+2025-12-15,NIVEA_004,FMCG,118,0,V3_lag_rolling_calendar_promo,151.99968
+2025-12-22,NIVEA_004,FMCG,134,0,V3_lag_rolling_calendar_promo,147.48192
+2025-12-29,NIVEA_004,FMCG,126,0,V3_lag_rolling_calendar_promo,110.10036
+2025-11-03,NIVEA_005,FMCG,126,0,V3_lag_rolling_calendar_promo,132.36957
+2025-11-10,NIVEA_005,FMCG,148,0,V3_lag_rolling_calendar_promo,140.65154
+2025-11-17,NIVEA_005,FMCG,128,0,V3_lag_rolling_calendar_promo,133.0948
+2025-11-24,NIVEA_005,FMCG,232,1,V3_lag_rolling_calendar_promo,223.72533
+2025-12-01,NIVEA_005,FMCG,142,0,V3_lag_rolling_calendar_promo,138.62532
+2025-12-08,NIVEA_005,FMCG,106,0,V3_lag_rolling_calendar_promo,147.26576
+2025-12-15,NIVEA_005,FMCG,122,0,V3_lag_rolling_calendar_promo,137.08882
+2025-12-22,NIVEA_005,FMCG,169,0,V3_lag_rolling_calendar_promo,139.66925
+2025-12-29,NIVEA_005,FMCG,104,0,V3_lag_rolling_calendar_promo,120.3725
+2025-11-03,SIGNIFY_001,Appliances,16,0,V3_lag_rolling_calendar_promo,18.961935
+2025-11-10,SIGNIFY_001,Appliances,21,0,V3_lag_rolling_calendar_promo,17.880278
+2025-11-17,SIGNIFY_001,Appliances,19,0,V3_lag_rolling_calendar_promo,17.55686
+2025-11-24,SIGNIFY_001,Appliances,35,1,V3_lag_rolling_calendar_promo,29.749918
+2025-12-01,SIGNIFY_001,Appliances,21,0,V3_lag_rolling_calendar_promo,22.128294
+2025-12-08,SIGNIFY_001,Appliances,24,0,V3_lag_rolling_calendar_promo,21.412342
+2025-12-15,SIGNIFY_001,Appliances,21,0,V3_lag_rolling_calendar_promo,22.744818
+2025-12-22,SIGNIFY_001,Appliances,15,0,V3_lag_rolling_calendar_promo,22.198366
+2025-12-29,SIGNIFY_001,Appliances,19,0,V3_lag_rolling_calendar_promo,20.367342
+2025-11-03,SIGNIFY_002,Appliances,27,0,V3_lag_rolling_calendar_promo,27.403091
+2025-11-10,SIGNIFY_002,Appliances,35,0,V3_lag_rolling_calendar_promo,27.147247
+2025-11-17,SIGNIFY_002,Appliances,23,0,V3_lag_rolling_calendar_promo,28.040934
+2025-11-24,SIGNIFY_002,Appliances,30,1,V3_lag_rolling_calendar_promo,47.56349
+2025-12-01,SIGNIFY_002,Appliances,31,0,V3_lag_rolling_calendar_promo,28.749817
+2025-12-08,SIGNIFY_002,Appliances,21,0,V3_lag_rolling_calendar_promo,28.964823
+2025-12-15,SIGNIFY_002,Appliances,24,0,V3_lag_rolling_calendar_promo,27.667633
+2025-12-22,SIGNIFY_002,Appliances,29,0,V3_lag_rolling_calendar_promo,26.609627
+2025-12-29,SIGNIFY_002,Appliances,15,0,V3_lag_rolling_calendar_promo,26.980923
+2025-11-03,SIGNIFY_003,Appliances,30,0,V3_lag_rolling_calendar_promo,26.572678
+2025-11-10,SIGNIFY_003,Appliances,26,0,V3_lag_rolling_calendar_promo,28.699562
+2025-11-17,SIGNIFY_003,Appliances,30,0,V3_lag_rolling_calendar_promo,27.651701
+2025-11-24,SIGNIFY_003,Appliances,47,1,V3_lag_rolling_calendar_promo,44.34119
+2025-12-01,SIGNIFY_003,Appliances,23,0,V3_lag_rolling_calendar_promo,28.779951
+2025-12-08,SIGNIFY_003,Appliances,31,0,V3_lag_rolling_calendar_promo,26.808184
+2025-12-15,SIGNIFY_003,Appliances,26,0,V3_lag_rolling_calendar_promo,29.485056
+2025-12-22,SIGNIFY_003,Appliances,26,0,V3_lag_rolling_calendar_promo,29.007597
+2025-12-29,SIGNIFY_003,Appliances,24,0,V3_lag_rolling_calendar_promo,27.404722
+2025-11-03,SIGNIFY_004,Appliances,32,0,V3_lag_rolling_calendar_promo,32.390556
+2025-11-10,SIGNIFY_004,Appliances,31,0,V3_lag_rolling_calendar_promo,31.162104
+2025-11-17,SIGNIFY_004,Appliances,28,0,V3_lag_rolling_calendar_promo,31.581982
+2025-11-24,SIGNIFY_004,Appliances,52,1,V3_lag_rolling_calendar_promo,51.7285
+2025-12-01,SIGNIFY_004,Appliances,27,0,V3_lag_rolling_calendar_promo,32.206432
+2025-12-08,SIGNIFY_004,Appliances,33,0,V3_lag_rolling_calendar_promo,29.436178
+2025-12-15,SIGNIFY_004,Appliances,34,0,V3_lag_rolling_calendar_promo,29.610588
+2025-12-22,SIGNIFY_004,Appliances,31,0,V3_lag_rolling_calendar_promo,31.151834
+2025-12-29,SIGNIFY_004,Appliances,28,0,V3_lag_rolling_calendar_promo,28.08958
+2025-11-03,SIGNIFY_005,Appliances,31,0,V3_lag_rolling_calendar_promo,27.580004
+2025-11-10,SIGNIFY_005,Appliances,28,0,V3_lag_rolling_calendar_promo,29.915718
+2025-11-17,SIGNIFY_005,Appliances,32,0,V3_lag_rolling_calendar_promo,30.816824
+2025-11-24,SIGNIFY_005,Appliances,59,1,V3_lag_rolling_calendar_promo,45.348045
+2025-12-01,SIGNIFY_005,Appliances,34,0,V3_lag_rolling_calendar_promo,32.12395
+2025-12-08,SIGNIFY_005,Appliances,34,0,V3_lag_rolling_calendar_promo,29.196358
+2025-12-15,SIGNIFY_005,Appliances,35,0,V3_lag_rolling_calendar_promo,31.394197
+2025-12-22,SIGNIFY_005,Appliances,36,0,V3_lag_rolling_calendar_promo,32.84684
+2025-12-29,SIGNIFY_005,Appliances,31,0,V3_lag_rolling_calendar_promo,30.572409
+2025-11-03,YSL_001,High Value,7,0,V3_lag_rolling_calendar_promo,7.05609
+2025-11-10,YSL_001,High Value,6,0,V3_lag_rolling_calendar_promo,7.05609
+2025-11-17,YSL_001,High Value,7,0,V3_lag_rolling_calendar_promo,7.05609
+2025-11-24,YSL_001,High Value,10,1,V3_lag_rolling_calendar_promo,11.912347
+2025-12-01,YSL_001,High Value,6,0,V3_lag_rolling_calendar_promo,7.10957
+2025-12-08,YSL_001,High Value,7,0,V3_lag_rolling_calendar_promo,6.924519
+2025-12-15,YSL_001,High Value,4,0,V3_lag_rolling_calendar_promo,6.924519
+2025-12-22,YSL_001,High Value,6,0,V3_lag_rolling_calendar_promo,7.0196595
+2025-12-29,YSL_001,High Value,5,0,V3_lag_rolling_calendar_promo,7.5967484
+2025-11-03,YSL_002,High Value,9,0,V3_lag_rolling_calendar_promo,7.05609
+2025-11-10,YSL_002,High Value,7,0,V3_lag_rolling_calendar_promo,7.118099
+2025-11-17,YSL_002,High Value,8,0,V3_lag_rolling_calendar_promo,6.96
+2025-11-24,YSL_002,High Value,11,1,V3_lag_rolling_calendar_promo,12.010049
+2025-12-01,YSL_002,High Value,7,0,V3_lag_rolling_calendar_promo,7.2230725
+2025-12-08,YSL_002,High Value,7,0,V3_lag_rolling_calendar_promo,7.3723254
+2025-12-15,YSL_002,High Value,7,0,V3_lag_rolling_calendar_promo,6.9522266
+2025-12-22,YSL_002,High Value,9,0,V3_lag_rolling_calendar_promo,6.924519
+2025-12-29,YSL_002,High Value,6,0,V3_lag_rolling_calendar_promo,7.87952
+2025-11-03,YSL_003,High Value,10,0,V3_lag_rolling_calendar_promo,9.160003
+2025-11-10,YSL_003,High Value,11,0,V3_lag_rolling_calendar_promo,9.228605
+2025-11-17,YSL_003,High Value,9,0,V3_lag_rolling_calendar_promo,9.34988
+2025-11-24,YSL_003,High Value,15,1,V3_lag_rolling_calendar_promo,14.421976
+2025-12-01,YSL_003,High Value,9,0,V3_lag_rolling_calendar_promo,10.751981
+2025-12-08,YSL_003,High Value,9,0,V3_lag_rolling_calendar_promo,10.42108
+2025-12-15,YSL_003,High Value,13,0,V3_lag_rolling_calendar_promo,10.42108
+2025-12-22,YSL_003,High Value,10,0,V3_lag_rolling_calendar_promo,10.629915
+2025-12-29,YSL_003,High Value,12,0,V3_lag_rolling_calendar_promo,10.290395
+2025-11-03,YSL_004,High Value,11,0,V3_lag_rolling_calendar_promo,11.211139
+2025-11-10,YSL_004,High Value,13,0,V3_lag_rolling_calendar_promo,11.089073
+2025-11-17,YSL_004,High Value,12,0,V3_lag_rolling_calendar_promo,11.167614
+2025-11-24,YSL_004,High Value,21,1,V3_lag_rolling_calendar_promo,18.245798
+2025-12-01,YSL_004,High Value,14,0,V3_lag_rolling_calendar_promo,13.453405
+2025-12-08,YSL_004,High Value,14,0,V3_lag_rolling_calendar_promo,13.967119
+2025-12-15,YSL_004,High Value,15,0,V3_lag_rolling_calendar_promo,13.611275
+2025-12-22,YSL_004,High Value,13,0,V3_lag_rolling_calendar_promo,13.611275
+2025-12-29,YSL_004,High Value,12,0,V3_lag_rolling_calendar_promo,13.498596
+2025-11-03,YSL_005,High Value,13,0,V3_lag_rolling_calendar_promo,13.274611
+2025-11-10,YSL_005,High Value,13,0,V3_lag_rolling_calendar_promo,13.152546
+2025-11-17,YSL_005,High Value,12,0,V3_lag_rolling_calendar_promo,13.152546
+2025-11-24,YSL_005,High Value,20,1,V3_lag_rolling_calendar_promo,20.976328
+2025-12-01,YSL_005,High Value,11,0,V3_lag_rolling_calendar_promo,13.4973345
+2025-12-08,YSL_005,High Value,12,0,V3_lag_rolling_calendar_promo,13.698687
+2025-12-15,YSL_005,High Value,12,0,V3_lag_rolling_calendar_promo,13.342842
+2025-12-22,YSL_005,High Value,14,0,V3_lag_rolling_calendar_promo,13.152546
+2025-12-29,YSL_005,High Value,13,0,V3_lag_rolling_calendar_promo,13.3301
