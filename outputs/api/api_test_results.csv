@@ -1,0 +1,4 @@
+Test_Case,SKU,Category,Demand_Type,Actual_Sales,Predicted_Sales,HTTP_Status,API_Status
+1,NIVEA_001,FMCG,Peak,123,78.33,200,success
+2,NIVEA_005,FMCG,Normal,106,147.27,200,success
+3,SIGNIFY_004,Appliances,Normal,28,31.58,200,success

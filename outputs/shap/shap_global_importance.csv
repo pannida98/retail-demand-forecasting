@@ -1,0 +1,13 @@
+Feature,Mean_Absolute_SHAP
+Lag_1,20.981085
+Rolling_Mean_8,9.7802105
+Lag_4,7.45964
+Is_Double_Day,3.6187117
+SKU_Code,3.4244626
+Rolling_Mean_4,2.9302206
+Week_Of_Year,2.329834
+Is_Promotion,2.2489393
+Lag_2,0.85091776
+Is_Peak,0.31429526
+Category_Code,0.1543127
+Month,0.12705843
